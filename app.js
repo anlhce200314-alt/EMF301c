@@ -448,7 +448,7 @@ function App() {
               <span>Quiz EMF301c</span>
             </h1>
             <p class="mute">
-              ${QUESTIONS.length} câu Điện từ học tổng hợp từ 5 thư mục đề thi. Bấm chọn, chấm liền, giải thích tiếng Việt theo bài giảng.
+              ${QUESTIONS.length} câu Điện từ học tổng hợp từ 6 thư mục đề thi (đã lọc trùng). Bấm chọn, chấm liền, giải thích tiếng Việt theo bài giảng.
             </p>
           </div>
           ${themeToggleBtn}
@@ -589,7 +589,7 @@ function App() {
               • Các câu làm sai được lưu tự động trên trình duyệt thiết bị; khi bạn ôn lại và trả lời đúng, câu đó sẽ tự động được gỡ khỏi danh sách sai.
             </p>
             <p>
-              • Thư mục <b>1</b> trùng hoàn toàn 50 câu với <b>EMF301c SP26 FE 16H20</b> nên đã gộp chung một bộ có đáp án gốc. Bộ <b>SP26 RE</b> bỏ 3 câu lỗi <code>[no text]</code> (#15, #21, #34). Đáp án & giải thích cho <b>SP26 RE</b>, <b>SU26 FE</b>, <b>SU26 RE</b> được đối chiếu trực tiếp theo 20 tài liệu bài giảng Tuần 1–4.
+              • Thư mục <b>1</b> trùng hoàn toàn 50 câu với <b>EMF301c SP26 FE 16H20</b> nên đã gộp chung một bộ có đáp án gốc. Bộ <b>SP26 RE</b> bỏ 3 câu lỗi <code>[no text]</code> (#15, #21, #34). Bộ <b>FA26 FE</b> đã lọc bỏ 22 câu trùng, giữ lại 28 câu mới kèm đáp án gốc. Đáp án & giải thích toàn bộ bộ đề đều đối chiếu trực tiếp từ 20 tài liệu bài giảng Tuần 1–4.
             </p>
           </div>
         </section>
@@ -892,7 +892,7 @@ function App() {
 
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {
-    navigator.serviceWorker.register("./sw.js").catch(() => {});
+    navigator.serviceWorker.register("./sw.js", { updateViaCache: "none" }).catch(() => {});
   });
 }
 
