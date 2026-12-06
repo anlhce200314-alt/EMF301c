@@ -1,0 +1,10 @@
+{
+  "name": "Quiz EMF301c",
+  "short_name": "Quiz EMF",
+  "description": "Ôn tập trắc nghiệm Điện từ học EMF301c với giải thích tiếng Việt theo bài giảng.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f5f9",
+  "theme_color": "#3d4ee0",
+  "icons": []
+}
