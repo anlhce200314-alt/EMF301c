@@ -23,6 +23,12 @@ export const SECTIONS = [
     "label": "SU26 RE",
     "subtitle": "EMF301c_SU26_RE_254745 · đối chiếu Week 1–4",
     "count": 50
+  },
+  {
+    "id": "fa26_fe",
+    "label": "FA26 FE",
+    "subtitle": "EMF301c_FA26_FE_968310 · 28 câu mới (đã lọc trùng)",
+    "count": 28
   }
 ];
 
@@ -1127,14 +1133,14 @@ export const QUESTIONS = [
     "question": "What is the potential difference across the ends of a conductor with resistance $R$ carrying a current $I$?",
     "options": {
       "A": "$V = IR$",
-      "B": "$V = IR$ *(trùng trên ảnh đề gốc)*",
+      "B": "$V = IR$ (trùng trên ảnh đề gốc)",
       "C": "$V = I\\,R$",
       "D": "$V = I^2 R$"
     },
     "answer": [
       "A"
     ],
-    "explain": "Theo định luật Ohm, hiệu điện thế giữa hai đầu dây dẫn điện trở $R$ có dòng $I$ chạy qua là $V = IR$ (Week 4-5, Slide 16). *(Lưu ý: ảnh đề gốc `EMF301c SP26 FE RE_10.webp` bị lỗi in trùng `V = IR` ở cả A và B; đối chiếu với câu tương tự ở `SU26 RE #10`, đáp án chuẩn là A)*."
+    "explain": "Theo định luật Ohm, hiệu điện thế giữa hai đầu dây dẫn điện trở $R$ có dòng $I$ chạy qua là $V = IR$ (Week 4-5, Slide 16). (Lưu ý: ảnh đề gốc EMF301c SP26 FE RE_10.webp bị lỗi in trùng $V = IR$ ở cả A và B; đối chiếu với câu tương tự ở SU26 RE #10, đáp án chuẩn là A)."
   },
   {
     "id": "sp26_re_11",
@@ -1432,7 +1438,7 @@ export const QUESTIONS = [
       "A",
       "B"
     ],
-    "explain": "Định luật Gauss cho điện trường có hai dạng tương đương nhau: dạng vi phân $\\nabla\\cdot\\mathbf{E} = \\frac{\\rho}{\\varepsilon_0}$ (A) và dạng tích phân $\\int \\mathbf{E}\\cdot d\\mathbf{A} = \\frac{Q_{\\text{enc}}}{\\varepsilon_0}$ (B) (Week 1-4, Slide 25–27). *(Lưu ý: E là định luật Gauss cho từ trường, cũng đúng về mặt toán học nhưng A và B là hai dạng vi phân/tích phân trực tiếp của Gauss's Law cho điện)*."
+    "explain": "Định luật Gauss cho điện trường có hai dạng tương đương nhau: dạng vi phân $\\nabla\\cdot\\mathbf{E} = \\frac{\\rho}{\\varepsilon_0}$ (A) và dạng tích phân $\\int \\mathbf{E}\\cdot d\\mathbf{A} = \\frac{Q_{\\text{enc}}}{\\varepsilon_0}$ (B) (Week 1-4, Slide 25–27). (Lưu ý: E là định luật Gauss cho từ trường, cũng đúng về mặt toán học nhưng A và B là hai dạng vi phân/tích phân trực tiếp của Gauss's Law cho điện)."
   },
   {
     "id": "sp26_re_29",
@@ -1542,7 +1548,7 @@ export const QUESTIONS = [
     "answer": [
       "A"
     ],
-    "explain": "Với công thức tụ phẳng $C = \\frac{\\kappa\\varepsilon_0 A}{d}$, khi xét riêng ảnh hưởng của lớp vật liệu cách điện (điện môi) đặt giữa hai bản tụ, việc tăng hằng số điện môi $\\kappa$ (A) sẽ làm tăng điện dung. *(Lưu ý: tăng diện tích bản tụ C cũng làm tăng điện dung về mặt hình học, nhưng A là tính chất của vật liệu cách điện được hỏi)* (Week 2-4, Slide 14)."
+    "explain": "Với công thức tụ phẳng $C = \\frac{\\kappa\\varepsilon_0 A}{d}$, khi xét riêng ảnh hưởng của lớp vật liệu cách điện (điện môi) đặt giữa hai bản tụ, việc tăng hằng số điện môi $\\kappa$ (A) sẽ làm tăng điện dung. (Lưu ý: tăng diện tích bản tụ C cũng làm tăng điện dung về mặt hình học, nhưng A là tính chất của vật liệu cách điện được hỏi) (Week 2-4, Slide 14)."
   },
   {
     "id": "sp26_re_36",
@@ -1671,7 +1677,7 @@ export const QUESTIONS = [
     "answer": [
       "C"
     ],
-    "explain": "Dùng nguyên lý chồng chất (superposition) để cộng thế $\\phi(1) = \\sum \\phi_i$ và năng lượng các cặp điện tích $U = \\sum_{\\text{pairs}} \\frac{q_i q_j}{4\\pi\\varepsilon_0 r_{ij}}$ (Week 2-3, Slide 2; cũng khớp với câu #41 ở đề `SP26 FE`)."
+    "explain": "Dùng nguyên lý chồng chất (superposition) để cộng thế $\\phi(1) = \\sum \\phi_i$ và năng lượng các cặp điện tích $U = \\sum_{\\text{pairs}} \\frac{q_i q_j}{4\\pi\\varepsilon_0 r_{ij}}$ (Week 2-3, Slide 2; cũng khớp với câu #41 ở đề SP26 FE)."
   },
   {
     "id": "sp26_re_43",
@@ -1730,7 +1736,7 @@ export const QUESTIONS = [
       "B",
       "D"
     ],
-    "explain": "Đối chiếu trực tiếp với bản có công thức đầy đủ ở `SU26 RE #45`: các phương trình có mặt nguồn $\\rho$ (Gauss điện, A) và $\\mathbf{J}$ (Ampere–Maxwell, C) chỉ đúng dạng tổng quát khi có nguồn; trong không gian tự do ($\\rho=0, \\mathbf{J}=0$), hai phương trình thuần nhất không chứa nguồn là định luật Faraday (B: $\\nabla\\times\\mathbf{E} = -\\frac{\\partial\\mathbf{B}}{\\partial t}$) và định luật Gauss cho từ trường (D: $\\nabla\\cdot\\mathbf{B} = 0$) (Week 4-3, Slide 2, 7–8)."
+    "explain": "Đối chiếu trực tiếp với bản có công thức đầy đủ ở SU26 RE #45: các phương trình có mặt nguồn $\\rho$ (Gauss điện, A) và $\\mathbf{J}$ (Ampere–Maxwell, C) chỉ đúng dạng tổng quát khi có nguồn; trong không gian tự do ($\\rho=0, \\mathbf{J}=0$), hai phương trình thuần nhất không chứa nguồn là định luật Faraday (B: $\\nabla\\times\\mathbf{E} = -\\frac{\\partial\\mathbf{B}}{\\partial t}$) và định luật Gauss cho từ trường (D: $\\nabla\\cdot\\mathbf{B} = 0$) (Week 4-3, Slide 2, 7–8)."
   },
   {
     "id": "sp26_re_46",
@@ -2097,7 +2103,7 @@ export const QUESTIONS = [
     "answer": [
       "D"
     ],
-    "explain": "Để đơn giản hóa tính toán điện trường từ phân bố đối xứng (như mặt phẳng/đĩa tích điện ở gần bề mặt hoặc trục đối xứng), phương pháp được nhấn mạnh dùng để rút gọn tích phân phức tạp là định luật Gauss kết hợp tính đối xứng (D) (Week 1-5, Slide 9–10). *(Lưu ý: với đĩa bán kính hữu hạn ở khoảng cách bất kỳ, tính chính xác tuyệt đối cần tích phân Coulomb)*."
+    "explain": "Để đơn giản hóa tính toán điện trường từ phân bố đối xứng (như mặt phẳng/đĩa tích điện ở gần bề mặt hoặc trục đối xứng), phương pháp được nhấn mạnh dùng để rút gọn tích phân phức tạp là định luật Gauss kết hợp tính đối xứng (D) (Week 1-5, Slide 9–10). (Lưu ý: với đĩa bán kính hữu hạn ở khoảng cách bất kỳ, tính chính xác tuyệt đối cần tích phân Coulomb)."
   },
   {
     "id": "su26_fe_16",
@@ -2170,7 +2176,7 @@ export const QUESTIONS = [
     "answer": [
       "A"
     ],
-    "explain": "Khi một hạt mang điện chuyển động trong điện trường tĩnh (trường bảo toàn $\\nabla\\times\\mathbf{E}=0$), tổng cơ năng (động năng + thế năng tĩnh điện) được bảo toàn (A) (Week 1-4, Slide 10–15). *(Lưu ý: điện tích của hạt C cũng luôn là đại lượng bất biến)*."
+    "explain": "Khi một hạt mang điện chuyển động trong điện trường tĩnh (trường bảo toàn $\\nabla\\times\\mathbf{E}=0$), tổng cơ năng (động năng + thế năng tĩnh điện) được bảo toàn (A) (Week 1-4, Slide 10–15). (Lưu ý: điện tích của hạt C cũng luôn là đại lượng bất biến)."
   },
   {
     "id": "su26_fe_20",
@@ -2243,7 +2249,7 @@ export const QUESTIONS = [
     "answer": [
       "C"
     ],
-    "explain": "Hằng số điện môi chân không $\\varepsilon_0$ (permittivity of free space) đặc trưng cho khả năng cho phép thiết lập đường sức điện trường trong chân không (xuất hiện trực tiếp trong $\\nabla\\cdot\\mathbf{E}=\\rho/\\varepsilon_0$ và $C = \\varepsilon_0 A/d$) (Week 1-4, Slide 6, 27). *(Nó cũng cùng $\\mu_0$ xác định vận tốc ánh sáng $c = 1/\\sqrt{\\mu_0\\varepsilon_0}$)*."
+    "explain": "Hằng số điện môi chân không $\\varepsilon_0$ (permittivity of free space) đặc trưng cho khả năng cho phép thiết lập đường sức điện trường trong chân không (xuất hiện trực tiếp trong $\\nabla\\cdot\\mathbf{E}=\\rho/\\varepsilon_0$ và $C = \\varepsilon_0 A/d$) (Week 1-4, Slide 6, 27). (Nó cũng cùng $\\mu_0$ xác định vận tốc ánh sáng $c = 1/\\sqrt{\\mu_0\\varepsilon_0}$)."
   },
   {
     "id": "su26_fe_24",
@@ -2449,7 +2455,7 @@ export const QUESTIONS = [
       "A",
       "C"
     ],
-    "explain": "Hai ví dụ điển hình của năng lượng tĩnh điện được chứng minh trong bài giảng là năng lượng trong tụ điện tích điện ($U = \\frac{1}{2}CV^2$, A) và thế năng tương tác giữa các điện tích điểm ($U = \\frac{q_1 q_2}{4\\pi\\varepsilon_0 r}$, C) (Week 2-3, Slide 2, 5). *(Ắc quy B là năng lượng hóa học; bánh xe D là động năng)*."
+    "explain": "Hai ví dụ điển hình của năng lượng tĩnh điện được chứng minh trong bài giảng là năng lượng trong tụ điện tích điện ($U = \\frac{1}{2}CV^2$, A) và thế năng tương tác giữa các điện tích điểm ($U = \\frac{q_1 q_2}{4\\pi\\varepsilon_0 r}$, C) (Week 2-3, Slide 2, 5). (Ắc quy B là năng lượng hóa học; bánh xe D là động năng)."
   },
   {
     "id": "su26_fe_35",
@@ -3043,7 +3049,7 @@ export const QUESTIONS = [
     "answer": [
       "A"
     ],
-    "explain": "Trong từ tĩnh học, $\\mathbf{B} = \\nabla\\times\\mathbf{A}$ cho phép cộng thêm $\\nabla\\psi$ vào $\\mathbf{A}$ mà không đổi $\\mathbf{B}$; để xác định duy nhất phương trình Poisson cho $\\mathbf{A}$ ($\\nabla^2\\mathbf{A} = -\\frac{\\mathbf{j}}{\\varepsilon_0 c^2}$), bài giảng chọn chuẩn Coulomb $\\nabla\\cdot\\mathbf{A} = 0$ (Week 3-3, Slide 4–5). *(Với trường động biến thiên thời gian, dùng chuẩn Lorenz $\\nabla\\cdot\\mathbf{A} = -\\frac{1}{c^2}\\frac{\\partial\\phi}{\\partial t}$, Week 4-2 Slide 61)*."
+    "explain": "Trong từ tĩnh học, $\\mathbf{B} = \\nabla\\times\\mathbf{A}$ cho phép cộng thêm $\\nabla\\psi$ vào $\\mathbf{A}$ mà không đổi $\\mathbf{B}$; để xác định duy nhất phương trình Poisson cho $\\mathbf{A}$ ($\\nabla^2\\mathbf{A} = -\\frac{\\mathbf{j}}{\\varepsilon_0 c^2}$), bài giảng chọn chuẩn Coulomb $\\nabla\\cdot\\mathbf{A} = 0$ (Week 3-3, Slide 4–5). (Với trường động biến thiên thời gian, dùng chuẩn Lorenz $\\nabla\\cdot\\mathbf{A} = -\\frac{1}{c^2}\\frac{\\partial\\phi}{\\partial t}$, Week 4-2 Slide 61)."
   },
   {
     "id": "su26_re_17",
@@ -3373,7 +3379,7 @@ export const QUESTIONS = [
     "answer": [
       "A"
     ],
-    "explain": "Mục 11-4 nhấn mạnh rằng điện trường cục bộ bên trong hốc của chất điện môi phụ thuộc trực tiếp vào **hình dạng của hốc** (khe hẹp song song $\\mathbf{E}$ cho $E_0=E$, khe dẹt vuông góc cho $E+P/\\varepsilon_0$, hốc cầu cho $E+P/3\\varepsilon_0$) (Week 2-5, Slide 17–25). *(Hằng số $\\kappa$ của vật liệu cũng quyết định độ lớn $\\mathbf{P}$)*."
+    "explain": "Mục 11-4 nhấn mạnh rằng điện trường cục bộ bên trong hốc của chất điện môi phụ thuộc trực tiếp vào hình dạng của hốc (khe hẹp song song $\\mathbf{E}$ cho $E_0=E$, khe dẹt vuông góc cho $E+P/\\varepsilon_0$, hốc cầu cho $E+P/3\\varepsilon_0$) (Week 2-5, Slide 17–25). (Hằng số $\\kappa$ của vật liệu cũng quyết định độ lớn $\\mathbf{P}$)."
   },
   {
     "id": "su26_re_35",
@@ -3427,7 +3433,7 @@ export const QUESTIONS = [
     "answer": [
       "C"
     ],
-    "explain": "Định luật Biot–Savart tính **từ trường** sinh ra bởi dòng điện (thuộc từ tĩnh học - magnetostatics), KHÔNG phải nguyên lý của tĩnh điện học (electrostatics) (Week 1-4, Slide 3; Week 3-3, Slide 26–29)."
+    "explain": "Định luật Biot–Savart tính từ trường sinh ra bởi dòng điện (thuộc từ tĩnh học - magnetostatics), KHÔNG phải nguyên lý của tĩnh điện học (electrostatics) (Week 1-4, Slide 3; Week 3-3, Slide 26–29)."
   },
   {
     "id": "su26_re_38",
@@ -3670,5 +3676,515 @@ export const QUESTIONS = [
       "D"
     ],
     "explain": "Hệ phương trình Maxwell thuộc điện từ học cổ điển: giải thích sóng điện từ (A), cảm ứng điện từ (B) và từ trường do dòng điện (C), hoàn toàn KHÔNG xác định trạng thái lượng tử (Quantum state determination, D) (Week 4-2, Slide 20–24)."
+  },
+  {
+    "id": "fa26_fe_3",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 3,
+    "chooseCount": 1,
+    "question": "The capacitance $C$ of a parallel plate capacitor filled with a dielectric $\\kappa$ is:",
+    "options": {
+      "A": "Unchanged",
+      "B": "Zero",
+      "C": "Increased by $\\kappa$",
+      "D": "Reduced by $1/\\kappa$"
+    },
+    "answer": [
+      "C"
+    ],
+    "explain": "Khi lấp đầy chất điện môi có hằng số điện môi $\\kappa$ vào giữa hai bản tụ phẳng, điện dung tăng lên $\\kappa$ lần: $C = \\frac{\\kappa\\varepsilon_0 A}{d} = \\kappa C_0$ (Week 2-4, Slide 14)."
+  },
+  {
+    "id": "fa26_fe_4",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 4,
+    "chooseCount": 1,
+    "question": "Consider a conducting loop in a changing magnetic field. Which of the following scenarios will NOT induce an electromotive force (emf) in the loop?",
+    "options": {
+      "A": "A decreasing magnetic field with a stationary loop.",
+      "B": "An increasing magnetic field with a fixed loop.",
+      "C": "A constant magnetic field with a moving loop inside it.",
+      "D": "A constant magnetic field with a stationary loop."
+    },
+    "answer": [
+      "D"
+    ],
+    "explain": "Theo định luật cảm ứng Faraday ($\\mathcal{E} = -\\frac{d\\Phi_B}{dt}$), suất điện động chỉ xuất hiện khi từ thông $\\Phi_B$ qua vòng dây biến thiên (do $\\mathbf{B}$ đổi hoặc vòng dây chuyển động cắt từ trường). Nếu $\\mathbf{B}$ không đổi và vòng dây đứng yên (D) thì $\\Delta\\Phi_B = 0$, không sinh ra emf (Week 3-5, Slide 10–11; Week 4-1, Slide 5–7)."
+  },
+  {
+    "id": "fa26_fe_5",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 5,
+    "chooseCount": 2,
+    "question": "Select the factors that can influence the capacitance of a capacitor in the context of the final project.",
+    "options": {
+      "A": "Current through the plates",
+      "B": "Polarity of the plates",
+      "C": "Distance between the plates",
+      "D": "Area of the plates"
+    },
+    "answer": [
+      "C",
+      "D"
+    ],
+    "explain": "Điện dung tụ phẳng $C = \\frac{\\kappa\\varepsilon_0 A}{d}$ phụ thuộc vào diện tích bản tụ $A$ (D) và khoảng cách giữa hai bản $d$ (C), không phụ thuộc vào dòng điện tức thời hay cực tính điện áp (Week 2-1, Slide 27)."
+  },
+  {
+    "id": "fa26_fe_6",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 6,
+    "chooseCount": 1,
+    "question": "How does the potential energy of a system of two charges change if the distance between them is halved?",
+    "options": {
+      "A": "It remains the same",
+      "B": "It quadruples",
+      "C": "It is halved",
+      "D": "It doubles"
+    },
+    "answer": [
+      "D"
+    ],
+    "explain": "Thế năng tĩnh điện giữa hai điện tích là $U = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r}$, tỉ lệ nghịch bậc nhất với khoảng cách $r$. Khi giảm $r$ đi một nửa ($r/2$), thế năng tăng gấp đôi (D) (Week 2-3, Slide 2)."
+  },
+  {
+    "id": "fa26_fe_7",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 7,
+    "chooseCount": 1,
+    "question": "How can the relationship between electrostatics and heat flow be explained using governing equations?",
+    "options": {
+      "A": "Maxwell's equations",
+      "B": "Navier-Stokes equation",
+      "C": "Poisson equation",
+      "D": "Fourier's law of heat conduction"
+    },
+    "answer": [
+      "C"
+    ],
+    "explain": "Phép tương đồng tĩnh điện học – truyền nhiệt cho thấy cả thế tĩnh điện ($\\nabla^2\\phi = -\\frac{\\rho}{\\varepsilon_0}$) và phân bố nhiệt độ ổn định ($\\nabla^2 T = -\\frac{s}{K}$) đều tuân theo cùng phương trình Poisson (Week 2-1, Slide 2; Week 3-1, Slide 4–5)."
+  },
+  {
+    "id": "fa26_fe_8",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 8,
+    "chooseCount": 1,
+    "question": "Which of the following statements is NOT correct regarding properties of AC circuits?",
+    "options": {
+      "A": "Reactive power is a significant factor in AC circuits.",
+      "B": "Reactance is irrelevant in AC circuit analysis.",
+      "C": "Current and voltage in AC circuits can be out of phase.",
+      "D": "AC circuits operate with time-varying current."
+    },
+    "answer": [
+      "B"
+    ],
+    "explain": "Trong mạch AC, tổng trở $Z = R + iX$ gồm điện trở thực $R$ và điện kháng $X$ ($X_L = \\omega L$, $X_C = -1/(\\omega C)$), nên điện kháng đóng vai trò thiết yếu để xác định biên độ và độ lệch pha dòng-áp (Week 4-5, Slide 10–17, 98). Phát biểu B nói điện kháng không liên quan là SAI."
+  },
+  {
+    "id": "fa26_fe_9",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 9,
+    "chooseCount": 2,
+    "question": "When deriving the vector potential from the current density, which of the following steps are involved?",
+    "options": {
+      "A": "Applying Faraday's Law directly.",
+      "B": "Integrating over the volume where the current is present.",
+      "C": "Using the Biot-Savart Law as a basis.",
+      "D": "Employing Gauss's Law for magnetism."
+    },
+    "answer": [
+      "B",
+      "C"
+    ],
+    "explain": "Từ phương trình $\\nabla^2\\mathbf{A} = -\\frac{\\mathbf{j}}{\\varepsilon_0 c^2}$, nghiệm thế vector được tính bằng tích phân thể tích trên vùng có dòng điện $\\mathbf{A}(1) = \\frac{1}{4\\pi\\varepsilon_0 c^2}\\int \\frac{\\mathbf{j}(2)\\,dV_2}{r_{12}}$ (B), đồng thời là cơ sở toán học liên hệ trực tiếp với định luật Biot–Savart (C) (Week 3-3, Slide 9–10, 26–29)."
+  },
+  {
+    "id": "fa26_fe_11",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 11,
+    "chooseCount": 1,
+    "question": "Which of the following best describes the mathematical representation of spherical waves?",
+    "options": {
+      "A": "They are simple linear functions of time and space.",
+      "B": "They are represented by radial functions multiplied by angular functions.",
+      "C": "They are constant over spherical surfaces.",
+      "D": "They are purely linear functions of radius."
+    },
+    "answer": [
+      "B"
+    ],
+    "explain": "Trong biểu diễn toán học tổng quát của sóng cầu và hài cầu (spherical waves / harmonics), nghiệm được tách thành hàm bán kính nhân với các hàm phụ thuộc góc (radial functions × angular functions) (Week 4-3, Slide 32–36)."
+  },
+  {
+    "id": "fa26_fe_15",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 15,
+    "chooseCount": 1,
+    "question": "An oscillating dipole radiates zero energy in which direction?",
+    "options": {
+      "A": "It radiates equally in all directions.",
+      "B": "At 45 degrees to the axis.",
+      "C": "Along the dipole axis.",
+      "D": "Perpendicular to the dipole axis."
+    },
+    "answer": [
+      "C"
+    ],
+    "explain": "Trường bức xạ xa của lưỡng cực dao động tỉ lệ với tích có hướng $\\ddot{\\mathbf{p}}\\times\\mathbf{r}$ (tức biên độ tỉ lệ $\\sin\\theta$), nên dọc theo trục lưỡng cực ($\\theta = 0^\\circ$ hoặc $180^\\circ$) lưỡng cực KHÔNG bức xạ năng lượng (Week 4-4, Slide 8, 30–31, 46)."
+  },
+  {
+    "id": "fa26_fe_16",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 16,
+    "chooseCount": 2,
+    "question": "Which of the following factors affect the capacitance of a parallel plate capacitor?",
+    "options": {
+      "A": "Shape of the plates",
+      "B": "Material of the plates",
+      "C": "Area of the plates",
+      "D": "Distance between the plates"
+    },
+    "answer": [
+      "C",
+      "D"
+    ],
+    "explain": "Theo công thức tụ phẳng $C = \\frac{\\kappa\\varepsilon_0 A}{d}$, điện dung phụ thuộc vào diện tích hai bản (C) và khoảng cách giữa hai bản (D), không phụ thuộc vào loại kim loại làm bản tụ hay hình dạng mép trong mô hình lý tưởng (Week 2-1, Slide 27)."
+  },
+  {
+    "id": "fa26_fe_18",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 18,
+    "chooseCount": 1,
+    "question": "In an electromagnetic wave, how does the Poynting vector $\\mathbf{S}$ relate to the electric field $\\mathbf{E}$ and magnetic field $\\mathbf{B}$?",
+    "options": {
+      "A": "The Poynting vector is perpendicular to both E and B.",
+      "B": "The Poynting vector is parallel to the electric field E.",
+      "C": "The Poynting vector is parallel to the magnetic field B.",
+      "D": "The Poynting vector is a scalar quantity representing energy density."
+    },
+    "answer": [
+      "A"
+    ],
+    "explain": "Vector Poynting $\\mathbf{S} \\propto \\mathbf{E}\\times\\mathbf{B}$ chỉ hướng truyền năng lượng của sóng điện từ, do đó luôn vuông góc với cả $\\mathbf{E}$ và $\\mathbf{B}$ (Week 4-3, Slide 28)."
+  },
+  {
+    "id": "fa26_fe_19",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 19,
+    "chooseCount": 1,
+    "question": "A vector field $\\mathbf{A}$ has $\\nabla \\times \\mathbf{A} = 0$ everywhere in a simply connected region. This implies:",
+    "options": {
+      "A": "The divergence of A is also zero.",
+      "B": "$\\mathbf{A}$ is the curl of another vector.",
+      "C": "A must be zero.",
+      "D": "A can be expressed as the gradient of a scalar potential."
+    },
+    "answer": [
+      "D"
+    ],
+    "explain": "Theo Định lý 1 (Theorem 1) trong phép tính vi phân trường vector: nếu $\\nabla\\times\\mathbf{A} = 0$ trong miền đơn liên, thì tồn tại trường vô hướng $\\psi$ sao cho $\\mathbf{A} = \\nabla\\psi$ (trường bảo toàn/không xoáy) (Week 1-2, Slide 18; Week 1-3, Slide 21)."
+  },
+  {
+    "id": "fa26_fe_20",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 20,
+    "chooseCount": 1,
+    "question": "In a Bridge Circuit, the galvanometer reads zero when:",
+    "options": {
+      "A": "The battery is disconnected.",
+      "B": "$R_2/R_1 = R_x/R_3$",
+      "C": "$R_1 = R_x$",
+      "D": "All resistors are equal to 1 Ohm."
+    },
+    "answer": [
+      "B"
+    ],
+    "explain": "Trong mạch cầu Wheatstone, điện kế chỉ số 0 (cầu cân bằng, không có dòng qua nhánh giữa) khi tỉ số điện trở hai nhánh thỏa mãn $\\frac{R_2}{R_1} = \\frac{R_x}{R_3}$ (Week 4-5, Slide 86–87)."
+  },
+  {
+    "id": "fa26_fe_21",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 21,
+    "chooseCount": 1,
+    "question": "Magnetism is fundamentally described in the sources as:",
+    "options": {
+      "A": "A property of the ether.",
+      "B": "A relativistic correction to the electrical force (order $v^2/c^2$).",
+      "C": "A separate force of nature.",
+      "D": "Only possible in iron."
+    },
+    "answer": [
+      "B"
+    ],
+    "explain": "Bài giảng khẳng định từ tính thực chất là hiệu ứng tương đối tính bậc $v^2/c^2$ của lực điện khi quan sát dòng điện tích chuyển động (dù $v \\sim 0.01\\text{ cm/s}$ cho $v^2/c^2 \\sim 10^{-25}$, nhờ điện tích âm/dương cân bằng gần tuyệt đối nên hiệu ứng từ mới nổi bật) (Week 1-1, Slide 18, 30; Week 3-2, Slide 16–26)."
+  },
+  {
+    "id": "fa26_fe_22",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 22,
+    "chooseCount": 1,
+    "question": "How does Gauss's law help in calculating electric fields for symmetrical charge distributions?",
+    "options": {
+      "A": "By relating electric flux through a surface to the enclosed charge.",
+      "B": "By using symmetry properties to simplify field calculations.",
+      "C": "By providing the surface charge density directly.",
+      "D": "By determining the potential difference across the surface."
+    },
+    "answer": [
+      "A"
+    ],
+    "explain": "Định luật Gauss liên hệ thông lượng điện trường qua mặt kín đối xứng với tổng điện tích bao bên trong ($\\oint_S E_n\\,da = \\frac{Q_{\\text{enc}}}{\\varepsilon_0}$), giúp rút gọn bài toán tính $\\mathbf{E}$ thành phép tính đại số đơn giản (Week 1-4, Slide 25–28; Week 1-5, Slide 9–12)."
+  },
+  {
+    "id": "fa26_fe_23",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 23,
+    "chooseCount": 1,
+    "question": "What is a key concept discussed in the Week 2-1 lecture regarding electrostatics?",
+    "options": {
+      "A": "The mechanics of magnetic fields around current-carrying wires.",
+      "B": "Induction processes in alternating current circuits.",
+      "C": "The significance of dipole potential in electrostatics.",
+      "D": "The role of capacitance in energy storage devices."
+    },
+    "answer": [
+      "C"
+    ],
+    "explain": "Bài giảng Tuần 2-1 (Chương 6) dành trọng tâm cho thế tĩnh điện của lưỡng cực (dipole potential $\\phi = \\frac{1}{4\\pi\\varepsilon_0}\\frac{\\mathbf{p}\\cdot\\mathbf{e}_r}{r^2}$), khai triển đa cực cho vật trung hòa và ứng dụng phương pháp ảnh (Week 2-1, Slide 3–17)."
+  },
+  {
+    "id": "fa26_fe_24",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 24,
+    "chooseCount": 2,
+    "question": "Which of the following statements correctly describe the function of transformers in electrical circuits?",
+    "options": {
+      "A": "Transformers can increase or decrease AC voltages.",
+      "B": "Transformers store electrical energy for later use.",
+      "C": "Transformers convert AC to DC.",
+      "D": "Transformers work on the principle of electromagnetic induction.",
+      "E": "Transformers operate with both AC and DC."
+    },
+    "answer": [
+      "A",
+      "D"
+    ],
+    "explain": "Máy biến áp hoạt động dựa trên nguyên lý cảm ứng điện từ (hỗ cảm giữa hai cuộn dây quấn quanh lõi sắt lá, D) để tăng hoặc hạ điện áp xoay chiều AC (A) (Week 3-5, Slide 15; Week 4-1, Slide 41–45). Nó không hoạt động với dòng DC ổn định (E sai)."
+  },
+  {
+    "id": "fa26_fe_26",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 26,
+    "chooseCount": 1,
+    "question": "Analyze the effects of non-uniform polarization on charge density in dielectrics. Which of the following statements best describes this effect?",
+    "options": {
+      "A": "Non-uniform polarization changes the dielectric constant directly.",
+      "B": "Uniform polarization results in an increased internal electric field.",
+      "C": "Non-uniform polarization causes dielectric breakdown.",
+      "D": "Non-uniform polarization leads to induced surface charges."
+    },
+    "answer": [
+      "D"
+    ],
+    "explain": "Đáp án chuẩn theo đề là D (sự phân cực tạo điện tích liên kết bề mặt $\\sigma_{\\text{pol}} = \\mathbf{P}\\cdot\\mathbf{n}$). (Lưu ý mở rộng theo bài giảng Week 2-4, Slide 15–18: phân cực không đồng đều còn sinh ra mật độ điện tích khối phân cực $\\rho_{\\text{pol}} = -\\nabla\\cdot\\mathbf{P} \\ne 0$ bên trong vật liệu)."
+  },
+  {
+    "id": "fa26_fe_27",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 27,
+    "chooseCount": 1,
+    "question": "Which of Maxwell's equations describes how a magnetic field can be generated by a changing electric field?",
+    "options": {
+      "A": "Gauss's Law",
+      "B": "Ampère-Maxwell Law",
+      "C": "Faraday's Law of Induction",
+      "D": "Gauss's Law for Magnetism"
+    },
+    "answer": [
+      "B"
+    ],
+    "explain": "Phương trình Maxwell #4 — Định luật Ampère–Maxwell: $c^2\\nabla\\times\\mathbf{B} = \\frac{\\mathbf{j}}{\\varepsilon_0} + \\frac{\\partial\\mathbf{E}}{\\partial t}$ — bổ sung số hạng dòng dịch chuyển $\\frac{\\partial\\mathbf{E}}{\\partial t}$ giải thích việc điện trường biến thiên theo thời gian sinh ra từ trường (Week 4-2, Slide 6, 17)."
+  },
+  {
+    "id": "fa26_fe_33",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 33,
+    "chooseCount": 1,
+    "question": "If $\\nabla^2 \\psi = 0$ everywhere in a region, $\\psi$ is a harmonic function. If such a function is constant on all boundaries of a region containing no charges, then:",
+    "options": {
+      "A": "$\\psi$ must be linear in $x$.",
+      "B": "$\\psi$ must be zero everywhere.",
+      "C": "$\\psi$ must be constant throughout the region.",
+      "D": "$\\psi$ has a local maximum inside the region."
+    },
+    "answer": [
+      "C"
+    ],
+    "explain": "Theo định lý tính duy nhất của phương trình Laplace ($\\nabla^2\\psi = 0$ trong miền không có điện tích): nếu $\\psi$ là hằng số trên toàn bộ biên kín bao quanh miền đó thì $\\psi$ bắt buộc phải bằng hằng số đó tại mọi điểm bên trong miền (tương tự bên trong hốc vật dẫn tĩnh điện, Week 1-5, Slide 22–23)."
+  },
+  {
+    "id": "fa26_fe_38",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 38,
+    "chooseCount": 1,
+    "question": "What is the primary reason for using vector potentials in electromagnetic theory?",
+    "options": {
+      "A": "Vector potentials originate from scalar potentials.",
+      "B": "They simplify the mathematical expressions for fields.",
+      "C": "They ensure gauge invariance in equations.",
+      "D": "Fields can be described entirely by scalar potentials alone."
+    },
+    "answer": [
+      "B"
+    ],
+    "explain": "Sử dụng thế vector $\\mathbf{A}$ (và thế vô hướng $\\phi$) giúp đưa các phương trình Maxwell ghép cặp phức tạp về các phương trình Poisson/sóng tách rời đơn giản hơn nhiều theo từng thành phần ($\\nabla^2\\mathbf{A} = -\\frac{\\mathbf{j}}{\\varepsilon_0 c^2}$) (Week 3-3, Slide 9–10; Week 4-2, Slide 61–63)."
+  },
+  {
+    "id": "fa26_fe_39",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 39,
+    "chooseCount": 1,
+    "question": "In a dielectric liquid, the \"local field\" $E_{\\text{local}}$ acting on an individual atom is:",
+    "options": {
+      "A": "$(E + P)/(3\\varepsilon_0)$",
+      "B": "$E + P/(3\\varepsilon_0)$",
+      "C": "Equal to the average field $E$.",
+      "D": "$E - P/(3\\varepsilon_0)$"
+    },
+    "answer": [
+      "B"
+    ],
+    "explain": "Áp dụng mô hình hốc cầu trong chất điện môi lỏng đồng nhất (trường cục bộ Lorentz): từ chồng chất điện môi có hốc cầu và nút cầu phân cực đều $\\mathbf{E}_{\\text{plug}} = -\\frac{\\mathbf{P}}{3\\varepsilon_0}$, trường cục bộ tác dụng lên một nguyên tử là $E_{\\text{local}} = E + \\frac{P}{3\\varepsilon_0}$ (Week 2-5, Slide 23–25)."
+  },
+  {
+    "id": "fa26_fe_40",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 40,
+    "chooseCount": 2,
+    "question": "What are the key concepts involved in analyzing the behavior of charged particles under the influence of electromagnetic fields?",
+    "options": {
+      "A": "Lorentz force",
+      "B": "Faraday's law of induction",
+      "C": "Coulomb's law",
+      "D": "Motion equations of special relativity"
+    },
+    "answer": [
+      "A",
+      "D"
+    ],
+    "explain": "Ngay bài giảng mở đầu (\"4+1 Laws constitute Electrodynamics\"), chuyển động của hạt mang điện trong trường điện từ được xác định bởi lực Lorentz $\\mathbf{F} = q(\\mathbf{E} + \\mathbf{v}\\times\\mathbf{B})$ (A) và phương trình động lực học tương đối tính $\\frac{d}{dt}\\left[\\frac{m\\mathbf{v}}{\\sqrt{1-v^2/c^2}}\\right] = \\mathbf{F}$ (D) (Week 1-1, Slide 10, 19; Week 4-2, Slide 2)."
+  },
+  {
+    "id": "fa26_fe_41",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 41,
+    "chooseCount": 1,
+    "question": "The speed of light $c$ is derived from Maxwell's constants as:",
+    "options": {
+      "A": "$\\sqrt{\\varepsilon_0 / \\mu_0}$",
+      "B": "$\\varepsilon_0 \\cdot \\mu_0$",
+      "C": "$1 / \\mu_0$",
+      "D": "$1 / \\sqrt{\\varepsilon_0 / \\mu_0}$"
+    },
+    "answer": [
+      "D"
+    ],
+    "explain": "Đáp án trên ảnh đề là D. (Lưu ý quan trọng: công thức vật lý chính xác từ phương trình Maxwell là $c = \\frac{1}{\\sqrt{\\varepsilon_0\\mu_0}}$ do $\\mu_0\\varepsilon_0 c^2 = 1$; ảnh đề gốc câu 41 bị in nhầm dấu chia thành $1/\\sqrt{\\varepsilon_0/\\mu_0}$ ở đáp án D) (Week 1-4, Slide 6; Week 4-2, Slide 50)."
+  },
+  {
+    "id": "fa26_fe_45",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 45,
+    "chooseCount": 1,
+    "question": "Consider a charged particle moving through a uniform electric field. Which of the following statements best describes its motion?",
+    "options": {
+      "A": "The particle will experience constant acceleration in the direction of the electric field.",
+      "B": "The particle will eventually stop moving due to the electric field.",
+      "C": "The particle will maintain a constant velocity in the direction of the electric field.",
+      "D": "The particle will follow a parabolic trajectory in the electric field."
+    },
+    "answer": [
+      "A"
+    ],
+    "explain": "Trong điện trường đều $\\mathbf{E}$, điện tích $q$ chịu lực không đổi $\\mathbf{F} = q\\mathbf{E}$, nên theo định luật Newton hạt có gia tốc không đổi dọc theo phương của điện trường (với $q>0$ cùng chiều $\\mathbf{E}$, A) (Week 1-1, Slide 10)."
+  },
+  {
+    "id": "fa26_fe_46",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 46,
+    "chooseCount": 1,
+    "question": "According to the sources, why are the equations of different phenomena (heat, electrostatics, etc.) so similar?",
+    "options": {
+      "A": "They are all made of the same stuff.",
+      "B": "It is a mathematical coincidence.",
+      "C": "Gravity controls them all.",
+      "D": "They are the simplest vector equations involving spatial derivatives."
+    },
+    "answer": [
+      "D"
+    ],
+    "explain": "Ở mục 12-7 (\"The underlying unity of nature\"), giảng viên giải thích rằng khi giả thiết phân bố trơn và đẳng hướng trong không gian, các toán tử vi phân đơn giản nhất chỉ có gradient và divergence — vì thế nhiều hiện tượng (nhiệt, tĩnh điện, khuếch tán, chất lỏng không xoáy) đều dẫn về cùng một dạng phương trình vector đơn giản nhất (Week 3-1, Slide 39–40)."
+  },
+  {
+    "id": "fa26_fe_47",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 47,
+    "chooseCount": 1,
+    "question": "What is the relationship between electric flux and the electric field when passing through a surface?",
+    "options": {
+      "A": "Electric flux is independent of the area of the surface.",
+      "B": "Electric flux is maximum when the field is parallel to the surface.",
+      "C": "Electric flux is maximum when the field is perpendicular to the surface.",
+      "D": "Electric flux decreases with distance from the source of the field."
+    },
+    "answer": [
+      "C"
+    ],
+    "explain": "Thông lượng điện trường qua mặt phẳng diện tích $A$ là $\\Phi_E = \\mathbf{E}\\cdot\\mathbf{n}\\,A = EA\\cos\\alpha$ (với $\\alpha$ là góc giữa $\\mathbf{E}$ và pháp tuyến $\\mathbf{n}$). Thông lượng đạt cực đại khi $\\mathbf{E}$ vuông góc với bề mặt ($\\mathbf{E} \\parallel \\mathbf{n}$, C) và bằng 0 khi song song bề mặt (Week 1-1, Slide 16; Week 1-3, Slide 7)."
+  },
+  {
+    "id": "fa26_fe_49",
+    "section": "fa26_fe",
+    "sectionLabel": "FA26 FE",
+    "num": 49,
+    "chooseCount": 1,
+    "question": "Which physical quantity is described by the divergence of the electric field?",
+    "options": {
+      "A": "Magnetic field strength",
+      "B": "Charge density",
+      "C": "Electric potential",
+      "D": "Electric current"
+    },
+    "answer": [
+      "B"
+    ],
+    "explain": "Theo dạng vi phân của định luật Gauss (Phương trình Maxwell #1): $\\nabla\\cdot\\mathbf{E} = \\frac{\\rho}{\\varepsilon_0}$, divergence của điện trường tỉ lệ trực tiếp với mật độ điện tích khối $\\rho$ (Week 1-4, Slide 27; Week 4-2, Slide 2)."
   }
 ];
